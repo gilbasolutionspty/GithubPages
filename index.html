@@ -27,6 +27,18 @@
   footer h2 { font-size: 20px; margin: 0 0 12px; }
   footer a { color: #fff; }
   footer small { display: block; margin-top: 24px; color: #bcd0c0; }
+
+  /* weeds gallery */
+  .weeds { padding: 48px 0; background: #f6f8f6; }
+  .weeds h2 { font-size: 22px; margin: 0 0 8px; }
+  .weeds p.intro { margin: 0 0 20px; max-width: 680px; color: #444; }
+  .weeds .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; }
+  .weeds a.weed { display: block; text-decoration: none; color: #222; background: #fff; border: 1px solid #dfe7df; border-radius: 6px; overflow: hidden; }
+  .weeds a.weed img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 0; }
+  .weeds a.weed span { display: block; padding: 8px 12px; font-weight: bold; color: #1a5c2e; }
+  .weeds a.weed:hover span { text-decoration: underline; }
+  .weeds p.seeall { margin-top: 22px; }
+  @media (max-width: 600px) { .weeds .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
 </style>
 </head>
 <body>
@@ -36,7 +48,7 @@
     <img src="img/gilba-solutions-logo.png" width="200" height="89" alt="Gilba Solutions Pty Ltd logo">
     <h1>Turf products for sportsgrounds, golf courses and councils</h1>
     <p>Turf pigment, LED grow lights, turf sensors and turf care products, supplied from Bowral, NSW.</p>
-    <a class="btn" href="#contact">Ask about a product</a> <a class="more" href="blog.html">Blog</a> <a class="more" href="case-studies.html">Case studies</a>
+    <a class="btn" href="#contact">Ask about a product</a> <a class="more" href="blog.html">Blog</a> <a class="more" href="case-studies.html">Case studies</a> <a class="more" href="#weeds">Weeds</a>
   </div>
 </section>
 
@@ -86,6 +98,29 @@
       </div>
     </div>
     <p>Soil wetting agents are also available. Details are on <a href="https://gilbasolutions.com/soil-wetting-agents/">gilbasolutions.com</a>.</p>
+  </div>
+</section>
+
+<!-- weeds -->
+<section class="weeds" id="weeds">
+  <div class="wrap">
+    <h2>Vines, bushes and weeds of open ground</h2>
+    <p class="intro">Twelve vines, bushy weeds and weeds of bare ground. Each card opens its identification and control page on gilbasolutions.com.</p>
+    <div class="grid">
+      <a class="weed" href="https://gilbasolutions.com/amaranth/"><img src="img/weed-amaranthus.jpg" width="480" height="360" loading="lazy" alt="Amaranth plant in bare soil"><span>Amaranthus</span></a>
+      <a class="weed" href="https://gilbasolutions.com/asthma-weed/"><img src="img/weed-asthma-weed.jpg" width="480" height="360" loading="lazy" alt="Asthma weed stem held in a hand"><span>Asthma weed</span></a>
+      <a class="weed" href="https://gilbasolutions.com/bitter-gourd/"><img src="img/weed-bitter-gourd.jpg" width="480" height="360" loading="lazy" alt="Bitter gourd vine with yellow flowers"><span>Bitter gourd</span></a>
+      <a class="weed" href="https://gilbasolutions.com/caltrop/"><img src="img/weed-caltrop.jpg" width="480" height="360" loading="lazy" alt="Caltrop with a yellow flower"><span>Caltrop</span></a>
+      <a class="weed" href="https://gilbasolutions.com/cleaver/"><img src="img/weed-cleavers.jpg" width="480" height="360" loading="lazy" alt="Cleavers (sticky willy) beside a wall"><span>Cleavers</span></a>
+      <a class="weed" href="https://gilbasolutions.com/dock-weed/"><img src="img/weed-dock.jpg" width="480" height="360" loading="lazy" alt="Dock rosette"><span>Dock</span></a>
+      <a class="weed" href="https://gilbasolutions.com/fat-hen/"><img src="img/weed-fat-hen.jpg" width="480" height="360" loading="lazy" alt="Fat hen leaves"><span>Fat hen</span></a>
+      <a class="weed" href="https://gilbasolutions.com/field-bindweed/"><img src="img/weed-field-bindweed.jpg" width="480" height="360" loading="lazy" alt="Field bindweed white flower"><span>Field bindweed</span></a>
+      <a class="weed" href="https://gilbasolutions.com/horse-purslane/"><img src="img/weed-horse-purslane.jpg" width="480" height="360" loading="lazy" alt="Horse purslane in turf"><span>Horse purslane</span></a>
+      <a class="weed" href="https://gilbasolutions.com/japanese-knotweed/"><img src="img/weed-japanese-knotweed.jpg" width="480" height="360" loading="lazy" alt="Japanese knotweed (pink knotweed) spreading over a wall"><span>Japanese knotweed</span></a>
+      <a class="weed" href="https://gilbasolutions.com/sticky-nightshade/"><img src="img/weed-sticky-nightshade.jpg" width="480" height="360" loading="lazy" alt="Sticky nightshade with white flowers"><span>Sticky nightshade</span></a>
+      <a class="weed" href="https://gilbasolutions.com/stinkvine/"><img src="img/weed-stinkvine.jpg" width="480" height="360" loading="lazy" alt="Stinkvine"><span>Stinkvine</span></a>
+    </div>
+    <p class="seeall">See every weed in the <a href="https://gilbasolutions.com/australian-weed-identification-chart/">Australian weed identification chart</a> on gilbasolutions.com.</p>
   </div>
 </section>
 
